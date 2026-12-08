@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="ru">
+    <head>
+        <meta charset="utf-8">
+        <meta content="width=device-width, initial-scale=1.0" name="viewport">
+        <meta content="Сохранённые сборки — UNITE" name="description">
+        <title>Сохранённые сборки — UNITE</title>
+        <link href="css/style.css" rel="stylesheet">
+    </head>
+    <body>
+        <input aria-label="Переключить цветовую тему" class="theme-toggle" id="theme-toggle" type="checkbox">
+        <input aria-label="Открыть меню" class="menu-toggle" id="menu-toggle" type="checkbox">
+        <div class="site-shell">
+            <header class="site-header">
+                <a aria-label="UNITE — главная" class="brand" href="index.html">
+                    <span class="brand__mark">U</span>
+                    <span class="brand__name">UNITE</span>
+                </a>
+                <label class="menu-button" for="menu-toggle" title="Открыть или закрыть меню">
+                    <span class="visually-hidden">Открыть меню</span>
+                    <span aria-hidden="true"></span>
+                    <span aria-hidden="true"></span>
+                    <span aria-hidden="true"></span>
+                </label>
+                <nav aria-label="Основная навигация" class="site-nav">
+                    <a class="site-nav__link" href="index.html">Главная</a>
+                    <a class="site-nav__link" href="builder.html">Конфигуратор</a>
+                    <a class="site-nav__link" href="catalog.html">Каталог</a>
+                    <a class="site-nav__link" href="compat.html">Совместимость</a>
+                    <a class="site-nav__link" href="psu.html">Блок питания</a>
+                    <a class="site-nav__link is-current" href="saved.html">Сборки</a>
+                    <a class="site-nav__link" href="cart.html">Корзина</a>
+                    <label class="menu-close" for="menu-toggle">Закрыть меню ×</label>
+                </nav>
+                <label class="theme-switch" for="theme-toggle" title="Сменить цветовую тему">
+                    <span class="visually-hidden">Переключить цветовую тему</span>
+                    <span aria-hidden="true" class="theme-switch__action theme-switch__action--light">☀</span>
+                    <span aria-hidden="true" class="theme-switch__track">
+                        <span></span>
+                    </span>
+                    <span aria-hidden="true" class="theme-switch__action theme-switch__action--dark">☾</span>
+                </label>
+                <a class="header-cart" href="cart.html">Корзина <span>→</span>
+                </a>
+            </header>
+            <main class="page-content">
+                <section class="page-intro">
+                    <p class="eyebrow">ВАШИ КОНФИГУРАЦИИ</p>
+                    <h1>Сохранённые <span>сборки</span>
+                    </h1>
+                    <p>Примеры готовых конфигураций. В HTML/CSS-версии список статический: сохранение пользовательских сборок требует серверной части.</p>
+                </section>
+                <section class="section">
+                    <div class="section-heading">
+                        <div>
+                            <p class="eyebrow">ПРИМЕРЫ</p>
+                            <h2>Подборки UNITE</h2>
+                            <p class="section-heading__text">Несколько стартовых вариантов для разных задач.</p>
+                        </div>
+                        <a class="button button--primary" href="builder.html">Создать сборку ↗</a>
+                    </div>
+                    <div class="build-grid">
+                        <article class="build-card">
+                            <div class="build-card__visual build-card__visual--office">
+                                <span>01</span>
+                                <img alt="Процессор офисной сборки" src="img/cpu/processor.jpg">
+                            </div>
+                            <div class="build-card__body">
+                                <span class="tag">УЧЁБА И ОФИС</span>
+                                <h3>Базовая система</h3>
+                                <p>Core i3 · 16 ГБ RAM · SSD 500 ГБ</p>
+                                <div class="build-card__bottom">
+                                    <strong>35 000 ₽</strong>
+                                    <a href="catalog.html">Комплектующие →</a>
+                                </div>
+                            </div>
+                        </article>
+                        <article class="build-card">
+                            <div class="build-card__visual build-card__visual--game">
+                                <span>02</span>
+                                <img alt="Видеокарта игровой сборки" src="img/gpu/video-card.jpg">
+                            </div>
+                            <div class="build-card__body">
+                                <span class="tag tag--blue">ИГРЫ</span>
+                                <h3>Игровой старт</h3>
+                                <p>Ryzen 5 · RTX 4060 · 32 ГБ RAM</p>
+                                <div class="build-card__bottom">
+                                    <strong>75 000 ₽</strong>
+                                    <a href="catalog.html">Комплектующие →</a>
+                                </div>
+                            </div>
+                        </article>
+                        <article class="build-card">
+                            <div class="build-card__visual build-card__visual--work">
+                                <span>03</span>
+                                <img alt="Корпус рабочей станции" src="img/cases/case.jpg">
+                            </div>
+                            <div class="build-card__body">
+                                <span class="tag tag--green">РАБОТА</span>
+                                <h3>Рабочая станция</h3>
+                                <p>Ryzen 7 · RTX 4070 · 32 ГБ RAM</p>
+                                <div class="build-card__bottom">
+                                    <strong>120 000 ₽</strong>
+                                    <a href="catalog.html">Комплектующие →</a>
+                                </div>
+                            </div>
+                        </article>
+                    </div>
+                    <div class="catalog-note">
+                        <span class="catalog-note__icon">i</span>
+                        <span>Чтобы хранить индивидуальные сборки между посещениями сайта, потребуется база данных и серверная обработка.</span>
+                    </div>
+                </section>
+            </main>
+            <footer class="site-footer">
+                <div class="footer-grid">
+                    <div class="footer-brand">
+                        <a class="brand" href="index.html">
+                            <span class="brand__mark">U</span>
+                            <span class="brand__name">UNITE</span>
+                        </a>
+                        <p>Комплектующие и понятные примеры сборок персональных компьютеров.</p>
+                    </div>
+                    <div>
+                        <h3>Разделы</h3>
+                        <a href="index.html">Главная</a>
+                        <a href="builder.html">Конфигуратор</a>
+                        <a href="catalog.html">Каталог</a>
+                        <a href="cart.html">Корзина</a>
+                    </div>
+                    <div>
+                        <h3>Инструменты</h3>
+                        <a href="compat.html">Совместимость</a>
+                        <a href="psu.html">Блок питания</a>
+                        <a href="saved.html">Сохранённые сборки</a>
+                    </div>
+                </div>
+                <div class="footer-bottom">
+                    <span>© 2026 UNITE. Учебный проект.</span>
+                    <span>Данные и цены демонстрационные.</span>
+                </div>
+            </footer>
+        </div>
+    </body>
+</html>

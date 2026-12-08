@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="ru">
+    <head>
+        <meta charset="utf-8">
+        <meta content="width=device-width, initial-scale=1.0" name="viewport">
+        <meta content="Проверка совместимости — UNITE" name="description">
+        <title>Проверка совместимости — UNITE</title>
+        <link href="css/style.css" rel="stylesheet">
+    </head>
+    <body>
+        <!-- Переключатель цветовой темы: работает на CSS без JavaScript -->
+        <input aria-label="Переключить цветовую тему" class="theme-toggle" id="theme-toggle" type="checkbox">
+        <input aria-label="Открыть меню" class="menu-toggle" id="menu-toggle" type="checkbox">
+        <div class="site-shell">
+            <header class="site-header">
+                <a aria-label="UNITE — главная" class="brand" href="index.html">
+                    <span class="brand__mark">U</span>
+                    <span class="brand__name">UNITE</span>
+                </a>
+                <label class="menu-button" for="menu-toggle" title="Открыть или закрыть меню">
+                    <span class="visually-hidden">Открыть меню</span>
+                    <span aria-hidden="true"></span>
+                    <span aria-hidden="true"></span>
+                    <span aria-hidden="true"></span>
+                </label>
+                <nav aria-label="Основная навигация" class="site-nav">
+                    <a class="site-nav__link" href="index.html">Главная</a>
+                    <a class="site-nav__link" href="builder.html">Конфигуратор</a>
+                    <a class="site-nav__link" href="catalog.html">Каталог</a>
+                    <a class="site-nav__link is-current" href="compat.html">Совместимость</a>
+                    <a class="site-nav__link" href="psu.html">Блок питания</a>
+                    <a class="site-nav__link" href="saved.html">Сборки</a>
+                    <a class="site-nav__link" href="cart.html">Корзина</a>
+                    <label class="menu-close" for="menu-toggle">Закрыть меню ×</label>
+                </nav>
+                <label class="theme-switch" for="theme-toggle" title="Сменить цветовую тему">
+                    <span class="visually-hidden">Переключить цветовую тему</span>
+                    <span aria-hidden="true" class="theme-switch__action theme-switch__action--light">☀</span>
+                    <span aria-hidden="true" class="theme-switch__track">
+                        <span></span>
+                    </span>
+                    <span aria-hidden="true" class="theme-switch__action theme-switch__action--dark">☾</span>
+                </label>
+                <a class="header-cart" href="cart.html">Корзина <span>→</span>
+                </a>
+            </header>
+            <main class="page-content">
+                <section class="page-intro">
+                    <p class="eyebrow">ПЕРЕД ПОКУПКОЙ</p>
+                    <h1>Проверка <span>совместимости</span>
+                    </h1>
+                    <p>Справочная форма помогает проверить основные пары комплектующих. Автоматическая проверка характеристик в статической версии не выполняется.</p>
+                </section>
+                <section class="section">
+                    <div class="form-layout">
+                        <form action="#compat-result" class="form-panel" method="get">
+                            <h2>Выберите компоненты</h2>
+                            <label class="form-field">Процессор<select name="processor">
+                                    <option>Intel Core i5-12400F</option>
+                                    <option>AMD Ryzen 5 5600</option>
+                                    <option>AMD Ryzen 7 7700</option>
+                                </select>
+                            </label>
+                            <label class="form-field">Материнская плата<select name="board">
+                                    <option>MSI PRO B760M-A (LGA1700)</option>
+                                    <option>ASUS PRIME B550M-A (AM4)</option>
+                                    <option>MSI B650 GAMING PLUS (AM5)</option>
+                                </select>
+                            </label>
+                            <label class="form-field">Оперативная память<select name="memory">
+                                    <option>DDR4 3200 МГц</option>
+                                    <option>DDR5 5600 МГц</option>
+                                </select>
+                            </label>
+                            <label class="form-field">Видеокарта<select name="graphics">
+                                    <option>GeForce RTX 4060</option>
+                                    <option>GeForce RTX 4070</option>
+                                    <option>Radeon RX 7600</option>
+                                </select>
+                            </label>
+                            <button class="button button--primary" type="submit">Показать выбранные параметры</button>
+                        </form>
+                        <aside class="order-note">
+                            <p class="eyebrow">ЧТО ПРОВЕРИТЬ</p>
+                            <h2>Основные параметры</h2>
+                            <p>Сокет процессора и платы, тип памяти DDR4/DDR5, формат платы и корпуса, длину видеокарты и запас мощности блока питания.</p>
+                            <div class="order-note__line"></div>
+                            <span class="status">Справочная информация</span>
+                        </aside>
+                    </div>
+                    <div class="section" id="compat-result">
+                        <div class="section-heading">
+                            <div>
+                                <p class="eyebrow">ПАМЯТКА</p>
+                                <h2>Совместимость компонентов</h2>
+                            </div>
+                        </div>
+                        <div class="spec-grid">
+                            <article class="spec-card">
+                                <h3>Сокет</h3>
+                                <p>Процессор должен подходить к разъёму материнской платы: например, LGA1700, AM4 или AM5.</p>
+                            </article>
+                            <article class="spec-card">
+                                <h3>Оперативная память</h3>
+                                <p>Проверьте поколение памяти и поддерживаемые частоты платы.</p>
+                            </article>
+                            <article class="spec-card">
+                                <h3>Корпус и видеокарта</h3>
+                                <p>Учитывайте форм-фактор платы и физическую длину видеокарты.</p>
+                            </article>
+                        </div>
+                    </div>
+                </section>
+            </main>
+            <footer class="site-footer">
+                <div class="footer-grid">
+                    <div class="footer-brand">
+                        <a class="brand" href="index.html">
+                            <span class="brand__mark">U</span>
+                            <span class="brand__name">UNITE</span>
+                        </a>
+                        <p>Комплектующие и понятные примеры сборок персональных компьютеров.</p>
+                    </div>
+                    <div>
+                        <h3>Разделы</h3>
+                        <a href="index.html">Главная</a>
+                        <a href="builder.html">Конфигуратор</a>
+                        <a href="catalog.html">Каталог</a>
+                        <a href="cart.html">Корзина</a>
+                    </div>
+                    <div>
+                        <h3>Инструменты</h3>
+                        <a href="compat.html">Совместимость</a>
+                        <a href="psu.html">Блок питания</a>
+                        <a href="saved.html">Сохранённые сборки</a>
+                    </div>
+                </div>
+                <div class="footer-bottom">
+                    <span>© 2026 UNITE. Учебный проект.</span>
+                    <span>Данные и цены демонстрационные.</span>
+                </div>
+            </footer>
+        </div>
+    </body>
+</html>

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 64">
+<rect x="2" y="2" width="60" height="60" rx="17" fill="#3157e8"/>
+<path d="M17 20h30v8H25v8h19v8H25v8h-8z" fill="#fff"/>
+<path d="M47 16l7 7-7 7" fill="none" stroke="#9eb2ff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="76" y="43" font-family="Arial,sans-serif" font-size="31" font-weight="800" letter-spacing="1" fill="#17213a">UNITE</text>
+</svg>

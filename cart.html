@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="ru">
+    <head>
+        <meta charset="utf-8">
+        <meta content="width=device-width, initial-scale=1.0" name="viewport">
+        <meta content="Корзина заказов UNITE." name="description">
+        <title>Корзина — UNITE</title>
+        <link href="css/style.css" rel="stylesheet">
+    </head>
+    <body>
+        <!-- CSS-бургер не требует скриптов -->
+        <!-- Переключатель цветовой темы: работает на CSS без JavaScript -->
+        <input aria-label="Переключить цветовую тему" class="theme-toggle" id="theme-toggle" type="checkbox">
+        <input aria-label="Открыть меню" class="menu-toggle" id="menu-toggle" type="checkbox">
+        <div class="site-shell">
+            <header class="site-header">
+                <a aria-label="UNITE — главная" class="brand" href="index.html">
+                    <span class="brand__mark">U</span>
+                    <span class="brand__name">UNITE</span>
+                </a>
+                <label class="menu-button" for="menu-toggle" title="Открыть или закрыть меню">
+                    <span class="visually-hidden">Открыть меню</span>
+                    <span aria-hidden="true"></span>
+                    <span aria-hidden="true"></span>
+                    <span aria-hidden="true"></span>
+                </label>
+                <nav aria-label="Основная навигация" class="site-nav">
+                    <a class="site-nav__link" href="index.html">Главная</a>
+                    <a class="site-nav__link" href="builder.html">Конфигуратор</a>
+                    <a class="site-nav__link" href="catalog.html">Каталог</a>
+                    <a class="site-nav__link" href="compat.html">Совместимость</a>
+                    <a class="site-nav__link" href="psu.html">Блок питания</a>
+                    <a class="site-nav__link" href="saved.html">Сборки</a>
+                    <a class="site-nav__link is-current" href="cart.html">Корзина</a>
+                    <label class="menu-close" for="menu-toggle">Закрыть меню ×</label>
+                </nav>
+                <label class="theme-switch" for="theme-toggle" title="Сменить цветовую тему">
+                    <span class="visually-hidden">Переключить цветовую тему</span>
+                    <span aria-hidden="true" class="theme-switch__action theme-switch__action--light">☀</span>
+                    <span aria-hidden="true" class="theme-switch__track">
+                        <span></span>
+                    </span>
+                    <span aria-hidden="true" class="theme-switch__action theme-switch__action--dark">☾</span>
+                </label>
+                <a class="header-cart" href="cart.html">Корзина <span>→</span>
+                </a>
+            </header>
+            <main class="page-content">
+                <section class="page-intro">
+                    <p class="eyebrow">ВАШ ВЫБОР</p>
+                    <h1>Корзина <span>товаров</span>
+                    </h1>
+                    <p>Пример оформления заказа. Состав и количество ниже приведены для демонстрации формы.</p>
+                </section>
+                <section class="section cart-section">
+                    <div class="cart-layout">
+                        <div class="cart-main">
+                            <div class="section-heading">
+                                <div>
+                                    <p class="eyebrow">ЗАКАЗ</p>
+                                    <h2>Выбранные товары</h2>
+                                </div>
+                                <span class="product-count">3 позиции</span>
+                            </div>
+                            <!-- Демонстрационная форма: переход к модальному макету, без передачи и сохранения данных. -->
+                            <form action="#order-success" class="cart-form" method="get">
+                                <article class="cart-item">
+                                    <img alt="Процессор Intel Core i5-12400F" src="img/cpu/processor.jpg">
+                                    <div class="cart-item__info">
+                                        <span class="product-category">ПРОЦЕССОР</span>
+                                        <h3>Intel Core i5-12400F</h3>
+                                        <p>6 ядер · 12 потоков · LGA1700</p>
+                                        <strong>12 500 ₽</strong>
+                                    </div>
+                                    <label class="quantity-field">Количество<input max="10" min="1" required="" type="number" value="1">
+                                        <input type="hidden" value="cpu-12400f">
+                                    </label>
+                                </article>
+                                <article class="cart-item">
+                                    <img alt="Видеокарта NVIDIA GeForce RTX 4060" src="img/gpu/video-card.jpg">
+                                    <div class="cart-item__info">
+                                        <span class="product-category">ВИДЕОКАРТА</span>
+                                        <h3>NVIDIA GeForce RTX 4060</h3>
+                                        <p>8 ГБ GDDR6 · 115 Вт</p>
+                                        <strong>33 000 ₽</strong>
+                                    </div>
+                                    <label class="quantity-field">Количество<input max="10" min="1" required="" type="number" value="1">
+                                        <input type="hidden" value="gpu-rtx4060">
+                                    </label>
+                                </article>
+                                <article class="cart-item">
+                                    <img alt="Оперативная память Kingston Fury 16 ГБ" src="img/ram/memory.svg">
+                                    <div class="cart-item__info">
+                                        <span class="product-category">ОПЕРАТИВНАЯ ПАМЯТЬ</span>
+                                        <h3>Kingston Fury 16 ГБ</h3>
+                                        <p>DDR4 · 3200 МГц · 2 × 8 ГБ</p>
+                                        <strong>4 500 ₽</strong>
+                                    </div>
+                                    <label class="quantity-field">Количество<input max="10" min="1" required="" type="number" value="1">
+                                        <input type="hidden" value="ram-kingston-16">
+                                    </label>
+                                </article>
+                                <div class="cart-form__actions">
+                                    <a class="button button--secondary" href="catalog.html">← Вернуться в каталог</a>
+                                    <button class="button button--primary" type="submit">Показать оформление <span>↗</span>
+                                    </button>
+                                </div>
+                            </form>
+                        </div>
+                        <aside class="order-note">
+                            <p class="eyebrow">ВАЖНО</p>
+                            <h2>Итого</h2>
+                            <p class="order-note__total">50 000 ₽</p>
+                            <p class="order-note__hint">Демонстрационная сумма набора при количестве по одной единице. Пересчёт не выполняется без JavaScript или серверной логики.</p>
+                            <div class="order-note__line"></div>
+                            <h3>Следующий шаг</h3>
+                            <p>Нажми «Показать оформление», чтобы увидеть макет окна успешного заказа. Данные не отправляются.</p>
+                            <a class="demo-modal__text-link" href="#order-error">Посмотреть пример ошибки</a>
+                        </aside>
+                    </div>
+                </section>
+                <div aria-labelledby="order-success-title" aria-modal="true" class="demo-modal" id="order-success" role="dialog">
+                    <a aria-label="Закрыть окно" class="demo-modal__backdrop" href="cart.html"></a>
+                    <div class="demo-modal__card demo-modal__card--order">
+                        <span class="demo-modal__icon demo-modal__icon--success">✓</span>
+                        <p class="eyebrow">ЗАКАЗ № UN-2026-001</p>
+                        <h2 id="order-success-title">Заказ оформлен!</h2>
+                        <p>Спасибо! В рабочей версии здесь появятся номер заказа, состав покупки и информация о дальнейших действиях.</p>
+                        <div class="demo-modal__order-line">
+                            <span>Демонстрационный итог</span>
+                            <strong>50 000 ₽</strong>
+                        </div>
+                        <p class="demo-modal__disclaimer">Это только макет подтверждения. Заказ не отправлен и не сохранён.</p>
+                        <a class="button button--primary" href="index.html">Вернуться на главную</a>
+                        <a class="demo-modal__text-link" href="#order-error">Посмотреть пример ошибки</a>
+                        <a class="demo-modal__text-link" href="#order-loading">Посмотреть загрузку</a>
+                    </div>
+                </div>
+                <div aria-labelledby="order-error-title" aria-modal="true" class="demo-modal" id="order-error" role="dialog">
+                    <a aria-label="Закрыть окно" class="demo-modal__backdrop" href="cart.html"></a>
+                    <div class="demo-modal__card">
+                        <span class="demo-modal__icon demo-modal__icon--error">!</span>
+                        <p class="eyebrow">ОШИБКА ОФОРМЛЕНИЯ</p>
+                        <h2 id="order-error-title">Не удалось оформить заказ</h2>
+                        <p>Так может выглядеть сообщение, если сервер не принял заказ или временно недоступен.</p>
+                        <a class="button button--secondary" href="cart.html">Вернуться в корзину</a>
+                    </div>
+                </div>
+                <div aria-labelledby="order-loading-title" aria-modal="true" class="demo-modal" id="order-loading" role="dialog">
+                    <a aria-label="Закрыть окно" class="demo-modal__backdrop" href="cart.html"></a>
+                    <div class="demo-modal__card">
+                        <span aria-hidden="true" class="demo-modal__spinner"></span>
+                        <p class="eyebrow">ОБРАБОТКА ЗАКАЗА</p>
+                        <h2 id="order-loading-title">Подготавливаем заказ…</h2>
+                        <p>Так может выглядеть экран ожидания ответа от сервера.</p>
+                        <p class="demo-modal__disclaimer">Демонстрационная анимация. Заказ не отправляется.</p>
+                        <a class="button button--secondary" href="cart.html">Закрыть</a>
+                    </div>
+                </div>
+            </main>
+            <footer class="site-footer">
+                <div class="footer-grid">
+                    <div class="footer-brand">
+                        <a class="brand" href="index.html">
+                            <span class="brand__mark">U</span>
+                            <span class="brand__name">UNITE</span>
+                        </a>
+                        <p>Комплектующие и понятные примеры сборок персональных компьютеров.</p>
+                    </div>
+                    <div>
+                        <h3>Навигация</h3>
+                        <a href="index.html">Главная</a>
+                        <a href="catalog.html">Каталог</a>
+                        <a href="cart.html">Корзина</a>
+                    </div>
+                    <div>
+                        <h3>Информация</h3>
+                        <a href="index.html#popular">Популярные сборки</a>
+                        <a href="catalog.html">Комплектующие</a>
+                    </div>
+                </div>
+                <div class="footer-bottom">
+                    <span>© 2026 UNITE. Учебный проект.</span>
+                    <span>Демонстрационная корзина.</span>
+                </div>
+            </footer>
+        </div>
+    </body>
+</html>
